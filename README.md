@@ -22,7 +22,7 @@ Echo records the work of AI agents step by step. Play a run back, see where it w
 ## Run it with Docker
 
 ```sh
-git clone https://github.com/mossmont/echo.git
+git clone https://github.com/doesrest/echo.git
 cd echo
 docker compose up -d
 docker compose logs
@@ -34,7 +34,7 @@ Everything lives in one volume. To put it on a domain, set `APP_URL` to the addr
 
 ## Run it without Docker
 
-You need Node 22.13 or newer.
+You need Node 22.19 or newer.
 
 ```sh
 npm ci
@@ -80,7 +80,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Echo } from "echo-client";
+import { Echo } from "doesrest-echo";
 
 const echo = new Echo({ key: process.env.ECHO_KEY!, url: "http://localhost:3000" });
 

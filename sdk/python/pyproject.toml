@@ -1,5 +1,5 @@
 [project]
-name = "echo-client"
+name = "doesrest-echo"
 version = "0.1.0"
 description = "Record, replay and test what AI agents do"
 license = "MIT"
@@ -7,6 +7,10 @@ license-files = ["LICENSE"]
 authors = [{ name = "Mossmont Developers", email = "developers@mossmont.com" }]
 readme = "README.md"
 requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://echo.does.rest"
+Source = "https://github.com/doesrest/echo"
 
 [build-system]
 requires = ["hatchling"]

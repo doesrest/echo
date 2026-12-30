@@ -1,9 +1,15 @@
 {
-  "name": "echo-client",
+  "name": "doesrest-echo",
   "version": "0.1.0",
   "description": "Record, replay and test what AI agents do",
   "license": "MIT",
   "author": "Mossmont Developers <developers@mossmont.com>",
+  "homepage": "https://echo.does.rest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doesrest/echo.git",
+    "directory": "sdk/typescript"
+  },
   "type": "module",
   "exports": {
     ".": {

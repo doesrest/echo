@@ -4,7 +4,7 @@ Record what your agent does, step by step. It needs Python 3.10 and nothing else
 
 ```python
 import os
-from echo_client import Echo
+from doesrest_echo import Echo
 
 echo = Echo(os.environ["ECHO_KEY"], url="http://localhost:3000")
 

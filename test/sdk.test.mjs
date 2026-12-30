@@ -35,7 +35,7 @@ test("the TypeScript SDK records a run and its failure", async () => {
 
 test("the Python SDK does the same", async () => {
   const stdout = await python(`
-from echo_client import Echo
+from doesrest_echo import Echo
 echo = Echo("${app.key}", url="${app.url}")
 with echo.runs.record("Pam", name="Report") as run:
     with run.step("tool", "open_sheet", input="Sales") as step:
