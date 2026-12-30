@@ -1,5 +1,5 @@
 {
-  "name": "doesrest-echo",
+  "name": "@doesrest/echo",
   "version": "0.1.0",
   "description": "Record, replay and test what AI agents do",
   "license": "MIT",

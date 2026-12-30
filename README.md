@@ -80,7 +80,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Echo } from "doesrest-echo";
+import { Echo } from "@doesrest/echo";
 
 const echo = new Echo({ key: process.env.ECHO_KEY!, url: "http://localhost:3000" });
 

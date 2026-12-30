@@ -3,7 +3,7 @@
 Record what your agent does, step by step. It has no dependencies and runs in Node, browsers and Workers.
 
 ```ts
-import { Echo } from "doesrest-echo";
+import { Echo } from "@doesrest/echo";
 
 const echo = new Echo({ key: process.env.ECHO_KEY!, url: "http://localhost:3000" });
 
